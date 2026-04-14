@@ -1,0 +1,926 @@
+[
+  {
+    "ContainingType": "TestSystem.Controllers.QuestionTypeController",
+    "Method": "Get",
+    "RelativePath": "api/QuestionType",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.QuestionTypeController",
+    "Method": "Create",
+    "RelativePath": "api/QuestionType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.QuestionTypeController",
+    "Method": "Update",
+    "RelativePath": "api/QuestionType/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.QuestionTypeController",
+    "Method": "Delete",
+    "RelativePath": "api/QuestionType/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.ResultController",
+    "Method": "Get",
+    "RelativePath": "api/Result",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.ResultController",
+    "Method": "Create",
+    "RelativePath": "api/Result",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "CandidateId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "TotalMarks",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "ObtainedMarks",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "RankOfCandidate",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Candidate.Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Candidate.Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Candidate.Age",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Candidate.Contact",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Candidate.Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TestId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.Venue",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.TestDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.QuestionMarks",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.IsNegativeMarking",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.TotalMarks",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.Description",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.Duration",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.TotalMark",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.ResultController",
+    "Method": "Update",
+    "RelativePath": "api/Result/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "CandidateId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "TotalMarks",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "ObtainedMarks",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "RankOfCandidate",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Candidate.Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Candidate.Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Candidate.Age",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Candidate.Contact",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Candidate.Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TestId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.Id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.Name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.Venue",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.TestDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.QuestionMarks",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.IsNegativeMarking",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.TotalMarks",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.Description",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.Duration",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Test.TotalMark",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.ResultController",
+    "Method": "Delete",
+    "RelativePath": "api/Result/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestQuestionsController",
+    "Method": "Get",
+    "RelativePath": "api/TestQuestions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestQuestionsController",
+    "Method": "Create",
+    "RelativePath": "api/TestQuestions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "testQuestion",
+        "Type": "TestSystem.Model.TestQuestion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestQuestionsController",
+    "Method": "Update",
+    "RelativePath": "api/TestQuestions/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "testQuestion",
+        "Type": "TestSystem.Model.TestQuestion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestQuestionsController",
+    "Method": "Delete",
+    "RelativePath": "api/TestQuestions/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateController",
+    "Method": "Get",
+    "RelativePath": "Candidate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateController",
+    "Method": "CreateCandidate",
+    "RelativePath": "Candidate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "candidate",
+        "Type": "TestSystem.Model.Candidate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateController",
+    "Method": "UpdateCandidate",
+    "RelativePath": "Candidate/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "candidate",
+        "Type": "TestSystem.Model.Candidate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateController",
+    "Method": "DeleteCandidate",
+    "RelativePath": "Candidate/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateAnswerController",
+    "Method": "Get",
+    "RelativePath": "CandidateAnswer",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateAnswerController",
+    "Method": "CreateAnswer",
+    "RelativePath": "CandidateAnswer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "answer",
+        "Type": "CandidateAnswer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateAnswerController",
+    "Method": "UpdateAnswer",
+    "RelativePath": "CandidateAnswer/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "answer",
+        "Type": "CandidateAnswer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateAnswerController",
+    "Method": "DeleteAnswer",
+    "RelativePath": "CandidateAnswer/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateAttemptController",
+    "Method": "Get",
+    "RelativePath": "CandidateAttempt",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateAttemptController",
+    "Method": "CreateAttempt",
+    "RelativePath": "CandidateAttempt",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "attempt",
+        "Type": "TestSystem.Models.CandidateAttempt",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateAttemptController",
+    "Method": "UpdateAttempt",
+    "RelativePath": "CandidateAttempt/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "attempt",
+        "Type": "TestSystem.Models.CandidateAttempt",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.CandidateAttemptController",
+    "Method": "DeleteAttempt",
+    "RelativePath": "CandidateAttempt/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.OptionsController",
+    "Method": "Get",
+    "RelativePath": "Options",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.OptionsController",
+    "Method": "Create",
+    "RelativePath": "Options",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "option",
+        "Type": "TestSystem.Model.Options",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.OptionsController",
+    "Method": "Update",
+    "RelativePath": "Options/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "option",
+        "Type": "TestSystem.Model.Options",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.OptionsController",
+    "Method": "Delete",
+    "RelativePath": "Options/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.QuestionsController",
+    "Method": "Get",
+    "RelativePath": "Questions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.QuestionsController",
+    "Method": "Create",
+    "RelativePath": "Questions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "question",
+        "Type": "TestSystem.Model.Questions",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.QuestionsController",
+    "Method": "Update",
+    "RelativePath": "Questions/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "question",
+        "Type": "TestSystem.Model.Questions",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.QuestionsController",
+    "Method": "Delete",
+    "RelativePath": "Questions/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Maktab.Controllers.SubjectController",
+    "Method": "Get",
+    "RelativePath": "Subject",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Maktab.Controllers.SubjectController",
+    "Method": "CreateSubjects",
+    "RelativePath": "Subject",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "subject",
+        "Type": "TestSystem.Model.Subjects",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Maktab.Controllers.SubjectController",
+    "Method": "UpdateSubjects",
+    "RelativePath": "Subject/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "subject",
+        "Type": "TestSystem.Model.Subjects",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Maktab.Controllers.SubjectController",
+    "Method": "DeleteSubjects",
+    "RelativePath": "Subject/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestController",
+    "Method": "Get",
+    "RelativePath": "Test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestController",
+    "Method": "CreateTest",
+    "RelativePath": "Test",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "test",
+        "Type": "TestSystem.Model.Test",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestController",
+    "Method": "UpdateTest",
+    "RelativePath": "Test/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "test",
+        "Type": "TestSystem.Model.Test",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestController",
+    "Method": "DeleteTest",
+    "RelativePath": "Test/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestSubjectController",
+    "Method": "Get",
+    "RelativePath": "TestSubject",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestSubjectController",
+    "Method": "Create",
+    "RelativePath": "TestSubject",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "testSubject",
+        "Type": "TestSystem.Model.TestSubject",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestSubjectController",
+    "Method": "Update",
+    "RelativePath": "TestSubject/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "testSubject",
+        "Type": "TestSystem.Model.TestSubject",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.TestSubjectController",
+    "Method": "Delete",
+    "RelativePath": "TestSubject/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TestSystem.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[TestSystem.WeatherForecast, TestSystem, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
